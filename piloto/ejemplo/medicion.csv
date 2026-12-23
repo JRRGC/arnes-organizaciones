@@ -1,0 +1,9 @@
+fecha;con_ia;minutos_hacer;minutos_revisar;errores_dentro;errores_fuera;nota
+semana 1;no;32;4;0;0;
+semana 1;no;28;5;1;0;
+semana 2;no;36;4;0;1;Se envió con un importe mal
+semana 2;no;31;4;1;0;
+semana 3;si;9;14;2;0;
+semana 3;si;8;12;1;0;
+semana 4;si;11;13;2;1;Se citó una condición que ya no existe
+semana 4;si;8;13;1;0;

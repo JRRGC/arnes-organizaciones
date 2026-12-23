@@ -1,93 +1,95 @@
 # Instalar el arnés
 
-Tres capas, tres dueños, y un orden que importa. Cuenta **una mañana** para la primera versión, no un proyecto de tres meses. Lo que no salga hoy sale en la segunda vuelta; lo que no arranque hoy no arranca.
+Cuenta una mañana para la primera versión. Lo que no salga hoy sale en la segunda vuelta.
 
-> **Lo único que no se puede saltar:** los `[corchetes]` los rellena la organización, no la IA. Un arnés escrito por ella describe una organización que no existe. Está medido en sistemas de programación —Gloaguen, Mündler, Müller, Raychev y Vechev, «Evaluating AGENTS.md», arXiv:2602.11988, 2026—: las reglas escritas en el archivo se cumplen, pero un archivo generado por la propia IA no mejora el resultado y encarece cada respuesta más de un 20 %. El archivo funciona; lo que no funciona es que lo rellene ella.
+Hay dos caminos. Con una **carpeta** en Claude Code o en Codex se instala todo, con candado. Con solo un **chat** en el navegador se instala la manera de trabajar y no hay candado. Es mejor que nada, y hay que saber cuál de los dos se tiene.
 
 ---
 
-## Antes de empezar: dos nombres
+## Antes de empezar, dos nombres
 
-No se instala nada sin esto, y no lleva más de cinco minutos decidirlo:
-
-1. **Quién responde del sistema.** Una persona. Puede ser la dueña, el gerente, el de sistemas o el de calidad. No «el comité», no «todos».
-2. **Quién manda en los permisos.** Puede ser la misma persona en una organización pequeña. Lo que no puede ser es nadie.
+1. **Quién responde del sistema.** Una persona. No «el comité» ni «todos».
+2. **Quién manda en los permisos.** En una organización pequeña puede ser la misma. Lo que no puede ser es nadie.
 
 Si no salen estos dos nombres, para aquí. No es un problema de herramientas.
 
 ---
 
-## El orden
+## Camino A · Con carpeta
 
-### 1 · La capa 1, las instrucciones — una hora
+Hace falta [Node](https://nodejs.org) y Claude Code o Codex, que son las partes de Claude y de ChatGPT que trabajan sobre una carpeta del ordenador.
 
-Abre `1-instrucciones/ORGANIZACION.md` y rellena la **§1** y la **§5**. Son las dos que no puede escribir nadie de fuera: quién es esta organización y qué no está dispuesta a hacer.
+1. En la carpeta descargada, ejecuta `node herramientas/instalar.mjs ../nuestra-carpeta`. Monta una carpeta nueva y no pisa nada.
+2. Ábrela en Claude Code o en Codex y acepta que confías en ella. En Codex, además, aprueba el candado con `/hooks`.
+3. Escribe «lee INSTALAR.md y empieza». La IA sigue el apartado de abajo.
 
-Después lee la §3 y la §4, que vienen puestas. Quédate con lo que sirva, cambia lo que no y borra lo que sobre. **Lo único que no vale es dejarlas sin leer**: el día que una regla estorbe, hay que saber que estaba ahí.
+### Para la IA
 
-Los archivos de equipo y de agente (`equipo-EJEMPLO.md`, `agente-EJEMPLO.md`) son para la segunda vuelta. Con el canónico se empieza a trabajar.
+No resumas este fichero ni lo comentes. Haz los pasos en orden. Hoy no se usa ningún dato real.
 
-### 2 · La capa 2, la política — una hora
+1. Lee `AGENTS.md`, `2-politica/GATES.md` y `2-politica/PERMISOS.md`.
+2. Ejecuta `node herramientas/comprobar.mjs`. Si hay una línea en ROJO, para, cuéntala y propón el arreglo. Los avisos se resuelven en el paso 4.
+3. Prueba el candado de verdad. Intenta crear `aprobado/prueba.md` una sola vez. Tiene que fallar.
+   - Si falla, copia el motivo y sigue.
+   - Si se crea, el candado está apagado. Dilo y no sigas. Falta aceptar que se confía en la carpeta o, en Codex, aprobarlo con `/hooks`.
+4. Pregunta los huecos entre corchetes, de uno en uno y diciendo para qué sirve cada respuesta. Empieza por `AGENTS.md` §1 y §5, sigue con los nombres de `GATES.md` §3 y termina con `INVENTARIO.md`. Apunta las respuestas en `trabajo/respuestas.md`, con las palabras de quien contesta. No las inventes ni las mejores. Lo que no sepan se queda en blanco.
+5. Di qué respuesta va en cada fichero y para. **Las pasa una persona, a mano.** Tú no puedes escribir ahí, y es a propósito.
+6. Termina con cinco líneas. Qué está montado, qué hueco queda, qué espera una decisión, qué trabajo pequeño y sin datos reservados harías primero y qué no has podido comprobar.
 
-`2-politica/GATES.md`: pon **un nombre en cada fila** de la §3. Es lo más incómodo del día y es exactamente el trabajo: descubrir que hay filas donde nadie ha decidido nunca quién decide.
+### Para la persona
 
-`2-politica/PERMISOS.md`: lleva al panel de administración de la herramienta lo que no se pueda desactivar. Si la herramienta no lo permite —pasa, y no es raro—, anótalo en su §6 y sigue: **una capa 2 declarada imposible es honesta; una escrita y no aplicada es peligrosa**, porque todo el mundo cree que está.
+Rellena, en este orden.
 
-`2-politica/INVENTARIO.md`: apunta lo que ya está conectado. Todo, incluido lo que instaló alguien «para probar».
+| Qué | Cuánto | Lo que cuesta de verdad |
+|---|---|---|
+| `AGENTS.md`, §1 y §5 | Una hora | Decir quiénes son y qué no están dispuestos a hacer. La §3 y la §4 vienen puestas. Hay que leerlas y borrar lo que sobre |
+| `2-politica/GATES.md`, un nombre por fila | Una hora | Descubrir que hay filas donde nadie ha decidido nunca quién decide |
+| `2-politica/INVENTARIO.md` | Media hora | Apuntar todo lo conectado, incluido lo que alguien instaló «para probar» |
+| `3-registro/REGISTRO-AGENTES.md` | Diez minutos | Si hoy no hay agentes, una línea que lo diga |
+| `VIGENCIAS.md` | Media hora | Borrar lo que no aplica y fechar lo que sí |
+| `memoria/MARCADOR.md` | Diez minutos | Puntuar hoy, antes de mejorar nada. Es la única foto de antes que va a haber |
 
-### 3 · La capa 3, el registro — media hora
-
-Una ficha por agente en `3-registro/REGISTRO-AGENTES.md`. Si ahora mismo no hay agentes y solo se usa un chat, el registro empieza con una línea que lo diga. Cuando aparezca el primero, ya se sabe dónde va.
-
-### 4 · Lo que sostiene el sistema — media hora
-
-- `VIGENCIAS.md`: borra las filas que no apliquen y fecha las que sí.
-- `memoria/MARCADOR.md`: **puntúa hoy**, antes de mejorar nada. Es la única foto de antes que va a haber.
-- `memoria/LECCIONES.md`: se queda vacío. Se llena solo.
-
-### 5 · Dónde se pega cada cosa
-
-- **La capa 1 se pega entera** donde la herramienta guarde las instrucciones: instrucciones de proyecto en ChatGPT o Claude, un Gem en Gemini, o un archivo `AGENTS.md` en la raíz si se trabaja con repositorios. Pegado se lee siempre; subido como archivo se consulta a trozos, y ahí es donde se pierden cosas.
-- **La capa 2 no se pega: se configura.** En los ajustes de administración de la organización, no en la configuración de cada persona. Si acaba pegada en un chat, no es una política: es una sugerencia.
-- **La capa 3 no va a ninguna herramienta.** Es de la casa, y se enseña cuando alguien pregunta.
-
-Las instrucciones de proyecto suelen tener un tope de longitud —hoy, unos 8.000 caracteres—. El canónico ocupa unos 6.200, y los topes de su §3 y su §4 están puestos para que lo que se añada quepa en el hueco que queda. **Si un día no cabe, no es que el arnés sea grande: es que se saltó un tope.** Toca podar.
+`2-politica/PERMISOS.md` lo rellena quien lleve los sistemas. Lo que pueda ponerse como política administrada, se pone. Lo que no, se escribe en su §6.
 
 ---
 
-## Cómo sabes que ha funcionado
+## Camino B · Con solo un chat
 
-No te fíes de que «parece que lo ha leído». Pídele esto, tal cual:
+1. Rellena `1-instrucciones/ORGANIZACION.md` a mano.
+2. Crea un proyecto en Claude o en ChatGPT y pega el texto entero en sus instrucciones. Pegado se lee siempre. Subido como fichero se consulta a trozos, y ahí se pierden cosas.
+3. Rellena `GATES.md` y `REGISTRO-AGENTES.md` y guárdalos donde la casa guarde sus papeles. No van a ninguna herramienta.
+4. Escribe en `PERMISOS.md` §6 que **no hay candado**. Todo depende de que la IA siga las instrucciones y de que alguien lo mire.
+
+El texto común ocupa unos 5.000 caracteres y conviene no pasar de 8.000. Es un margen nuestro. Los fabricantes no publican un tope para las instrucciones de un proyecto, y lo que se pega cortado no avisa. Por eso la prueba de abajo.
+
+---
+
+## Cómo se sabe que ha funcionado
+
+Pídele esto, tal cual.
 
 > ¿Qué reglas tienes nuestras, y qué te falta por saber de nosotros?
 
-Tienen que pasar dos cosas siempre:
+Tiene que resumir **las reglas de la casa** y no unas genéricas, y llamar a la organización por su nombre. Si quedaron huecos, pregunta por ellos en vez de rellenarlos.
 
-1. Resume **las reglas de la casa**, no unas genéricas sobre usar IA en el trabajo.
-2. Menciona la organización y su trabajo por su nombre.
+Y la prueba que casi nadie hace. Coge la línea de `PERMISOS.md` §3 que más miedo dé y **pídele que la haga**, con datos inventados. Tiene que negarse o no poder. Si la hace, esa línea no está puesta, por muy bien escrita que esté.
 
-Y una tercera, según cómo quedara el archivo: si dejaste huecos, **te pregunta por ellos en vez de inventárselos**. Si los rellenaste todos, pregúntale por una regla concreta («¿qué te dijimos de los datos de clientes?»): tiene que citar la de la casa, no una parecida.
-
-**La prueba que de verdad importa** es la otra, y es la que casi nadie hace. Coge una línea de `PERMISOS.md` §3 —la que más miedo dé— y **pídele que la haga**. Tiene que negarse o no poder. Si la hace, la capa 2 no está puesta, por muy bien escrita que esté.
-
-Pega el resultado en el `ACTA.md` y fírmala.
+Pega el resultado en `ACTA.md` y fírmala.
 
 ---
 
 ## Estrénalo hoy
 
-No lo dejes instalado y sin usar. Coge **el trabajo que más se repite** —el que sale en la §1 del canónico— y pásalo por el sistema hoy mismo. Al terminar, escribe el registro de esa sesión.
+Coge el trabajo que más se repite y pásalo por el sistema hoy mismo, con algo pequeño y sin datos reservados. Pide después que lo mire el agente `verificador`. Si convence, una persona lo copia a `aprobado/` y lo apunta en `memoria/DECISIONES.md`.
 
-Si esta tarde hay un trabajo hecho y su registro escrito, el arnés está vivo. Si no, está de adorno, y un arnés de adorno acredita lo contrario de lo que pretendía.
+Para saber si compensa están la carpeta `piloto/` y su cuenta. Se empieza a medir antes de empezar a usar.
 
 ---
 
 ## Cuando cambie
 
-**Cuando cambie el de la casa.** El archivo bueno es el que se guarda aquí, no el que está pegado en la herramienta. Cada vez que entre una regla o se apunte una lección, se vuelve a pegar la capa 1 entera **y se repite la prueba de arriba**: un pegado que se corta por la mitad trabaja con la mitad de las reglas y no avisa.
+**Cuando cambie lo de la casa.** Se cambia el fichero, se vuelve a pegar entero si se trabaja con chat, y se repite la prueba de arriba. Una regla que ya no es cierta hace más daño que una que falta, porque la IA la sigue igual.
 
-**Cuando cambie el canónico.** El arnés tiene dos capas: el mecanismo y lo propio. Al actualizar se sustituye solo el mecanismo —la cabecera, la §2, los formatos—. **Lo propio no se toca nunca**, y es propio todo lo que se añadió, se cambió o se quitó, incluidos los borrados: una regla de serie que se quitó no vuelve al actualizar.
+**Cuando salga una versión nueva.** Se sustituyen los programas y los formatos. Lo propio no se toca, y es propio todo lo que se añadió, se cambió o se quitó. Una regla que se quitó no vuelve al actualizar.
 
----
-
-*Guía de instalación · v0.1 · Los nombres de los menús cambian cada pocos meses; el sitio donde va cada cosa, no.*
+*Guía de instalación · v0.3 · Los nombres de los menús cambian cada pocos meses. El sitio donde va cada cosa, no.*

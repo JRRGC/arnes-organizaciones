@@ -1,0 +1,6 @@
+# Ajustes de Codex para esta carpeta. Solo se aplican cuando alguien acepta que confía en ella.
+sandbox_mode = "workspace-write"   # escribe aquí dentro y en ningún otro sitio
+approval_policy = "on-request"     # lo que se salga de ahí, lo pregunta
+
+[sandbox_workspace_write]
+network_access = false             # las órdenes no salen a internet

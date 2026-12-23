@@ -1,34 +1,36 @@
 # Acta de puesta en marcha
 
-Nada empieza a funcionar de verdad sin esto firmado. No es burocracia: es la diferencia entre un sistema que alguien decidió poner y uno que apareció.
+Nada empieza a funcionar de verdad sin esto firmado. Es la diferencia entre un sistema que alguien decidió poner y uno que apareció.
 
 ---
 
 **Sistema:** `[nombre]`
 **Qué hace:** `[una frase]`
-**Fecha:** `[fecha]` · **Versión del arnés:** `[v0.1]`
+**Fecha:** `[fecha]` · **Versión del arnés:** `[la que diga LEEME.md]`
+**Camino:** `[carpeta con candado, o solo chat y sin candado]`
 
 ## Antes de firmar, esto está hecho
 
-- [ ] `ORGANIZACION.md` relleno — sin corchetes en la §1 y la §5.
-- [ ] `GATES.md` con **un nombre en cada fila** de la §3, y suplente en la §5.
-- [ ] `PERMISOS.md` puesto donde el usuario no lo pueda desactivar — o escrito en su §6 que no ha podido ser, y por qué.
-- [ ] `INVENTARIO.md` con todo lo conectado, sin «y alguna cosa más».
-- [ ] `REGISTRO-AGENTES.md` con ficha por agente, cada una con dueño con nombre.
+- [ ] Las instrucciones, sin corchetes en la §1 y la §5.
+- [ ] `GATES.md` con **un nombre en cada fila**, y su suplente o un «no se hace».
+- [ ] `PERMISOS.md` con lo que frena cada fila de la §3. Donde ponga «nada», está escrito en la §6.
+- [ ] `INVENTARIO.md` con todo lo conectado.
+- [ ] `REGISTRO-AGENTES.md` con una ficha por agente, o una línea que diga que no hay ninguno.
 - [ ] `VIGENCIAS.md` revisado y fechado.
-- [ ] `MARCADOR.md` con la **medición inicial** hecha. Sin foto de antes no habrá después.
-- [ ] La prueba de instalación de `INSTALAR.md`, pasada y con el resultado pegado abajo.
-- [ ] Hay **una segunda persona** que sabe operar esto.
+- [ ] `MARCADOR.md` con la **medición inicial**.
+- [ ] `node herramientas/comprobar.mjs` sin líneas en ROJO, si hay carpeta.
+- [ ] **Una acción prohibida, intentada en la herramienta y negada.**
+- [ ] Una segunda persona que ya ha operado esto una vez.
 
-## Resultado de la prueba de instalación
+## Resultado de las pruebas
 
 ```
-[Pegar aquí la respuesta obtenida, tal cual. Si no se pega, no se hizo.]
+[Pegar aquí la respuesta tal cual. Si no se pega, no se hizo.]
 ```
 
-## Lo que sabemos que queda pendiente
+## Lo que queda pendiente
 
-`[De la deuda del dossier. Firmar con deuda conocida es normal; firmar fingiendo que no la hay, no.]`
+`[Lo mismo que diga el dossier en su §6. Firmar con algo pendiente es normal. Firmar fingiendo que no lo hay, no.]`
 
 ## Firmas
 
@@ -40,8 +42,6 @@ Nada empieza a funcionar de verdad sin esto firmado. No es burocracia: es la dif
 
 ---
 
-## Revisión
+Este sistema se vuelve a mirar el `[fecha]` y también **el día siguiente al primer incidente**.
 
-Este sistema se vuelve a mirar el `[fecha]`, y también **el día siguiente al primer incidente**, sea el que sea.
-
-*v0.1 · Se guarda firmada. Un acta que no se encuentra es un acta que no existe.*
+*v0.3 · Se guarda firmada.*

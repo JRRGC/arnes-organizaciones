@@ -1,0 +1,7 @@
+dato;valor;nota
+tarea;[la tarea que se va a medir];Una sola, que se repita al menos cuatro veces en cada mitad
+veces_al_mes;[número];Cuántas veces se hace en un mes normal
+valor_hora;[euros];Lo que cuesta una hora de quien la hace
+mantenimiento_min_mes;[minutos];Lo que se dedica al mes a mantener el arnés
+costes_mes;[euros];Lo que se paga al mes solo por esto
+montaje_horas;[horas];Lo que costó ponerlo en marcha

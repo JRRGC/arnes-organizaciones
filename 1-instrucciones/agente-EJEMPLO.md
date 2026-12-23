@@ -1,8 +1,8 @@
 # `[nombre del agente]`
 
-Instrucciones del agente que hace `[una frase]`. Se leen **después** del canónico y del arnés de su equipo.
+Instrucciones del agente que hace `[una frase]`. Se leen **después** del texto común y del arnés de su equipo.
 
-Cada agente que exista aquí tiene además su ficha en `REGISTRO-AGENTES.md`. Si no la tiene, no está autorizado y esto no debería estar en uso.
+Cada agente tiene además su ficha en `REGISTRO-AGENTES.md`. Si no la tiene, no está autorizado.
 
 ---
 
@@ -12,8 +12,7 @@ Cada agente que exista aquí tiene además su ficha en `REGISTRO-AGENTES.md`. Si
 
 ## 2 · Cómo lo hace
 
-1. `[El procedimiento, paso a paso, como se lo explicarías a alguien que entra hoy.]`
-2. `[...]`
+`[El objetivo y lo que tiene que saber de aquí. El paso a paso solo si el orden importa de verdad.]`
 
 ## 3 · Lo que decide y lo que consulta
 
@@ -23,10 +22,10 @@ Cada agente que exista aquí tiene además su ficha en `REGISTRO-AGENTES.md`. Si
 
 ## 4 · Cómo sabemos que lo hizo bien
 
-`[El criterio, en una frase comprobable. «Un buen resumen» no es comprobable; «no inventa ninguna cifra y cita el documento de origen en cada dato» sí.]`
+`[Una condición que otra persona pueda comprobar. «Un buen resumen» no lo es. «No inventa ninguna cifra y cita el documento de cada dato», sí.]`
 
-Y cuando no lo cumpla: se anota en `LECCIONES.md` y se corrige aquí. Un agente que falla dos veces igual tiene estas instrucciones mal escritas — no es que «la IA sea así».
+Lo comprueba `[quién, y no puede ser él mismo]`. Cuando no lo cumpla, se anota en `LECCIONES.md` y se corrige aquí. Un agente que falla dos veces igual tiene mal escritas estas instrucciones.
 
 ---
 
-*Capa 1 · arnés de agente · v0.1 · Dueño: el mismo que en su ficha del registro.*
+*Capa 1 · arnés de agente · v0.3 · Dueño, el mismo que en su ficha del registro.*

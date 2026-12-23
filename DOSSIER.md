@@ -1,8 +1,6 @@
-# Dossier de adopción — qué enseñar a quien tiene que fiarse
+# Dossier, qué enseñar a quien tiene que fiarse
 
-Para cuando alguien de fuera tenga que confiar en este sistema: una dirección que lo hereda, un cliente que pregunta, un auditor, un pliego, o el que venga cuando quien lo montó no esté.
-
-**La clave está medida y es contraintuitiva:** cuando un sistema no convence, casi nunca es porque esté mal hecho. Es porque **no se puede ver**. Esta página existe para que se vea.
+Para cuando alguien de fuera tenga que confiar en este sistema. Una dirección que lo hereda, un cliente que pregunta, un auditor, un pliego. Cabe en dos páginas, y si no cabe es que falta decidir algo.
 
 ---
 
@@ -16,13 +14,13 @@ Para cuando alguien de fuera tenga que confiar en este sistema: una dirección q
 |---|---|---|
 | Del sistema en conjunto | `[nombre y puesto]` | `[nombre]` |
 | De la política y los permisos | `[nombre]` | `[nombre]` |
-| De cada agente | `REGISTRO-AGENTES.md` | — |
+| De cada agente | Está en `REGISTRO-AGENTES.md` | |
 
 ## 3 · Qué puede hacer y qué no
 
-- **Hace:** `[...]`
-- **Propone, y decide una persona:** `[...]`
-- **No hace nunca:** `[...]` *(remite a `PERMISOS.md` §3)*
+- **Hace** `[...]`
+- **Propone, y decide una persona** `[...]`
+- **No puede hacer** `[...]`, y lo impide `[qué]`
 
 ## 4 · Qué datos toca
 
@@ -30,26 +28,25 @@ Para cuando alguien de fuera tenga que confiar en este sistema: una dirección q
 |---|---|---|---|
 | `[...]` | `[...]` | `[...]` | `[...]` |
 
-Si alguna fila lleva datos personales, aquí va también quién hizo la evaluación de impacto y cuándo.
+Si hay datos personales, aquí va quién hizo la evaluación de impacto y cuándo, o por qué no hacía falta.
 
 ## 5 · Qué queda registrado y dónde se mira
 
 `[Qué se guarda de cada trabajo, cuánto tiempo y quién puede consultarlo.]`
 
-## 6 · Deuda conocida
+## 6 · Lo que sabemos que está a medias
 
-Lo que sabemos que está a medias. **Esta sección es la que hace creíbles a las otras cinco**: un dossier sin ella se lee como un folleto.
+**Es la sección que hace creíbles a las otras cinco.** Sin ella se lee como un folleto.
 
 - `[qué falta, qué riesgo tiene y cuándo se piensa atacar]`
 
-## 7 · Cómo se verifica sin fiarse de nosotros
+## 7 · Cómo comprobarlo sin fiarse de nosotros
 
-Tres cosas que puede hacer quien lea esto, hoy y sin nuestra ayuda:
-
-1. Pedir el registro de `[un trabajo concreto]` y comprobar que dice quién lo firmó.
-2. Coger una fila de `PERMISOS.md` §3 e **intentar hacerla**. Tiene que fallar.
-3. Preguntar a `[el suplente]` cómo se opera esto. Si no sabe, la fila 7 del marcador es un 1, digamos lo que digamos.
+1. Elija un trabajo cualquiera de este mes y pida su registro. Tiene que decir quién lo comprobó y quién lo autorizó.
+2. Coja una fila de `PERMISOS.md` §3 e **intente hacerla** delante de nosotros. Tiene que fallar.
+3. Pregunte a la persona suplente cómo se opera esto, sin que esté la titular delante.
+4. Pida el último error y la regla que salió de él.
 
 ---
 
-*v0.1 · Se actualiza cuando cambie el sistema, no cuando lo pidan.*
+*v0.3 · Se actualiza cuando cambie el sistema, no cuando lo pidan.*

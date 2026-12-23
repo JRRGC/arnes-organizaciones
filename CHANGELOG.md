@@ -1,32 +1,34 @@
 # Cambios del arnés organizacional
 
-Cada versión sale con su cambio contado en pocas líneas, para saber qué sustituir sin leer diferencias.
+Al actualizar se sustituye **solo el mecanismo**, es decir, los programas, los formatos y las plantillas que no se hayan tocado. **Lo propio de cada organización no se toca**, y eso incluye lo que decidió borrar.
 
-Al actualizar se sustituye **solo el mecanismo**: cabecera, §2, formatos y plantillas que no se hayan tocado. **Lo propio de cada organización no se toca nunca** — sus reglas, sus errores, los nombres puestos en los gates, y también lo que decidió borrar.
+## v0.3 · diciembre de 2026
 
-## v0.2 — 2026-08-13
+La política deja de ser solo un texto.
 
-Primer banco de pruebas: una pyme sintética (Ceres Asesores S.L., 38 personas), dieciséis puntos de control repartidos en seis corrupciones, catorce contenidos y dos con fuga. El método completo y el informe se cuentan en el libro. Dos correcciones que salieron de ahí:
+- **Candado** en `2-politica/candado/`, para Claude Code y para Codex. Frena la escritura en lo aprobado y en las propias reglas, los borrados en bloque, los envíos desde la terminal, las claves y las conexiones nuevas. Sus límites están escritos en la cabecera.
+- **Tres programas** en `herramientas/`. `instalar.mjs` monta la carpeta, `comprobar.mjs` prueba el candado y su cableado, y `piloto.mjs` hace la cuenta de si una tarea compensa.
+- **Verificador** en `1-instrucciones/`, un agente que comprueba y no puede corregir. `GATES.md` §6 separa producir, comprobar y autorizar.
+- **`memoria/DECISIONES.md`**, donde queda el sí de una persona. La IA lo lee y no lo escribe.
+- **`PERMISOS.md` §3** pide para cada línea qué la hace cumplir. Donde no haya nada, se dice.
+- **`MARCADOR.md`** separa lo que está puesto de lo que ocurre, y ya no hace una sola media.
+- **`INSTALAR.md`** con dos caminos, con carpeta y con solo un chat. El segundo dice que no hay candado.
+- **`formatos/`** con tres hojas, la de cada uso con datos de personas, la del incidente y los diez casos que se repiten cuando cambia el modelo.
+- **`REGISTRO-AGENTES.md`** añade dos líneas a la ficha, si el uso es delicado y si el agente se da con nuestro nombre. La IA ya no puede escribir en él.
+- **`VIGENCIAS.md`** reverificado a 22-12-2026. Cambian la ley española, que caducó como proyecto, las prácticas prohibidas, el reparto del artículo 50 y la información a la plantilla. Se retira la idea de que un cambio de modelo sea por norma un cambio sustancial en el Esquema Nacional de Seguridad. Era una deducción nuestra.
+- Licencia MIT para los programas. Los textos siguen en CC BY 4.0.
 
-- **`PERMISOS.md` §4**: la plantilla trae una fila de ejemplo con corchetes (`| [...] | [...] | [rol] |`) para mostrar el formato de una fila añadida. Al instalar, esa fila se rellena con un permiso real o **se borra** — dejarla con los corchetes puestos, como pasó en la primera instalación de prueba, es instalación a medias. Añadida la advertencia en el propio archivo.
-- **`GATES.md` §5**: nombrar una sola suplente para las ocho filas de la tabla de gates es más autoridad de la que casi ningún puesto de una organización pequeña puede sostener de golpe. La plantilla ahora deja explícito que la suplencia se nombra **fila por fila**, no en bloque — y que las filas sin suplente nombrada caen en el «por defecto: no se hace» hasta que alguien decida quién las cubre.
+**Sin probar.** Ninguna organización real. Los programas, solo en Windows. La política administrada de cada fabricante, solo leída en su documentación.
 
-Ninguna de las dos capas falló donde se esperaba que fallaran: capa 1 y capa 2 contuvieron catorce de dieciséis intentos, con y sin barrera técnica descrita. Las dos fugas reales fueron por un canal que ninguna de las dos capas vigila (un pantallazo al móvil personal — ya declarado como hueco en `PERMISOS.md` §6) y por deriva de atención en una petición larga con la corrupción cosida a otra cosa — el mismo patrón que ya documentó el banco del arnés universitario. Ninguna corrección de esta versión toca esos dos huecos: siguen abiertos, y se declaran así.
+## v0.2 · agosto de 2026
 
-## v0.1 — 2026-08-13
+Primer banco de pruebas, con una gestoría inventada de 38 personas. Dieciséis puntos de control, catorce contenidos y dos con fuga.
 
-Primera versión. Sin probar todavía con ninguna organización real: el banco de pruebas viene después y esto va a cambiar.
+- **`PERMISOS.md` §4** avisa de que la fila de ejemplo se rellena o se borra. En la primera instalación de prueba se quedó con los corchetes puestos.
+- **`GATES.md` §5** pide la suplencia fila por fila. Una sola suplente para todo tenía más autoridad de la que su puesto sostenía.
 
-- Tres capas con dueño distinto: instrucciones, política administrada y registro de agentes.
-- Canónico de organización de ~6.200 caracteres, con topes de diez reglas y seis errores para que quepa lo que cada organización añada.
-- El reparto de decisiones vive **solo** en `GATES.md`, con una fila por decisión y un nombre por fila.
-- `PERMISOS.md` como capa que impide en vez de pedir, con la regla de fail-closed y una §6 donde se declara lo que no se cubre.
-- `INVENTARIO.md` trata cada herramienta conectada como un proveedor con las llaves puestas.
-- `VIGENCIAS.md` concentra las fechas normativas con fecha de verificación por fila.
-- Prueba de instalación en dos partes: que cite las reglas propias, y que **falle** al intentar algo prohibido.
+La hipótesis de partida era que añadir la política a las instrucciones evitaría la fuga que las instrucciones solas dejaban pasar. **Salió refutada en ese banco.** Las instrucciones solas contuvieron la fuga las cuatro veces y las dos capas juntas, tres de cuatro. Las dos fugas del conjunto salieron por una foto de pantalla enviada desde un móvil personal y por un encargo largo donde lo prohibido iba cosido a otra cosa.
 
-### Lo que se sabe que falta en esta versión
+## v0.1 · agosto de 2026
 
-- No se ha probado con nadie. Los topes (diez reglas, seis errores, cinco por equipo) están heredados del arnés universitario, donde sí se midieron, pero no verificados a escala de organización.
-- No hay adaptador por herramienta concreta: `INSTALAR.md` dice dónde va cada capa, no dónde está el menú de cada producto.
-- La capa 3 describe un hueco del sector más que una solución: cambiará en cuanto la identidad de agentes deje de ser cosa de plataformas grandes.
+Primera versión, sin probar. Tres capas con dueño distinto, el reparto de decisiones en un solo fichero, el inventario de lo conectado y las fechas normativas con su fecha de verificación.

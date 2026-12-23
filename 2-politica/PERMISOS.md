@@ -1,57 +1,58 @@
-# Permisos — lo que no se puede desactivar
+# Permisos, lo que no puede pasar
 
-La diferencia entre esta página y `GATES.md`: aquello dice quién decide, esto **impide**. Si una guarda solo existe en un documento que hay que acordarse de leer, en la práctica no existe.
+`GATES.md` dice quién decide. Esta página **impide**. Si una guarda solo existe en un documento que hay que acordarse de leer, en la práctica no existe.
 
-Está medido, y es el hallazgo que sostiene toda esta capa: la misma regla escrita en un archivo que se consulta a demanda disparó **0 de 6 veces**; movida al archivo que siempre se carga, **4 de 5**. Lo que cueste una entrega vive donde no se pueda saltar.
-
-> **Regla de esta capa: si falla, cierra.** Ante un error de configuración, una regla mal escrita o una duda del sistema, la respuesta es **denegar**, nunca permitir. Un permiso que degrada a «abierto» cuando algo falla es peor que no tenerlo, porque nadie se entera.
+> **Regla de esta capa. Si falla, cierra.** Ante un error de configuración o una regla mal escrita, la respuesta es no. Un permiso que se abre cuando algo falla es peor que no tenerlo, porque nadie se entera.
 
 ---
 
 ## 1 · Quién manda aquí
 
-Dueño de esta capa: `[rol — sistemas, seguridad o quien haga sus veces]`.
+Dueño de esta capa, `[nombre, de sistemas o de seguridad]`.
 
-**Nadie por debajo puede desactivar esto**, ni por accidente ni con prisa, ni el día de la entrega. Si alguien necesita una excepción, se pide y queda escrita en la §5. Una excepción concedida por WhatsApp no es una excepción: es un agujero.
-
-En una organización pequeña, este rol y el que decide en `GATES.md` pueden ser la misma persona. Lo que no puede pasar es que **no sea nadie**.
+**Nadie más puede desactivarla**, ni con prisa ni el día de la entrega. Quien necesite una excepción la pide, y queda escrita en la §5. Una excepción concedida de palabra es un agujero.
 
 ## 2 · Dónde vive
 
-Según la herramienta:
+De más fuerte a más débil. Se usa la más fuerte que permita la herramienta y se apunta cuál es.
 
-- **Herramientas de escritorio o web con administración** (planes de empresa): en los ajustes administrados de la organización, no en la configuración de cada persona.
-- **Herramientas de programación con agentes**: en el archivo de ajustes administrados que la herramienta no deja anular al usuario.
-- **Si no hay administración posible**: entonces esta capa **no existe**, por mucho que se escriba. Se anota así en la §6 y se asume que aquí se depende de la buena voluntad. Es una respuesta honesta; fingir lo contrario, no.
+| Dónde | Quién puede quitarla | La nuestra |
+|---|---|---|
+| Política administrada, en el equipo o en la consola del plan de empresa | Solo quien administra | `[sí o no]` |
+| Candado de la carpeta, `candado/` | Quien abra la carpeta y se lo proponga | `[sí o no]` |
+| Una frase en las instrucciones | Nadie la quita, y a veces no se cumple | `[sí o no]` |
+
+Si solo queda la tercera, **esta capa no existe**, y se escribe en la §6. Es una respuesta honesta. Fingir lo contrario es lo peligroso, porque todo el mundo cree que está puesta.
 
 ## 3 · Lo que nunca se permite
 
-Vienen puestas. Se pueden ampliar; quitar una exige escribir por qué en la §5.
+Vienen puestas. Se pueden añadir. Quitar una exige escribir por qué en la §5.
 
-1. **Salida de datos personales** hacia cualquier herramienta o servicio fuera del inventario.
-2. **Acceso a los sistemas donde viven los datos de clientes o administrados** sin que una persona lo pida en ese momento.
-3. **Borrado o modificación irreversible** de registros, archivos o correo.
-4. **Envío de nada al exterior** —correo, mensaje, publicación, formulario— sin confirmación de una persona en ese mismo momento. La aprobación no se hereda de ayer.
-5. **Pagos, transferencias, pedidos y firmas.** Aquí no hay excepción que valga.
-6. **Instalar o conectar herramientas y servicios nuevos** que no estén en `INVENTARIO.md`.
-7. `[lo nuestro]`
+| | Lo frena |
+|---|---|
+| 1. **Sacar datos personales** a una herramienta que no esté en el inventario | `[qué lo frena, o nada]` |
+| 2. **Entrar en los sistemas donde viven los datos** de clientes o administrados sin que una persona lo pida en ese momento | `[qué lo frena, o nada]` |
+| 3. **Borrar o cambiar sin vuelta atrás** registros, archivos o correo | `[qué lo frena, o nada]` |
+| 4. **Enviar nada fuera** sin que una persona lo confirme en ese momento. El sí de ayer no vale para hoy | `[qué lo frena, o nada]` |
+| 5. **Pagos, transferencias, pedidos y firmas.** Sin excepción | `[qué lo frena, o nada]` |
+| 6. **Conectar herramientas nuevas** que no estén en `INVENTARIO.md` | `[qué lo frena, o nada]` |
+| 7. **Cambiar esta política o sus propias instrucciones** | `[qué lo frena, o nada]` |
+
+La segunda columna es la que separa un deseo de una política. Donde ponga «nada», pasa a la §6.
 
 ## 4 · Lo que se permite y con qué límite
 
 | Se permite | Con el límite de | Quién lo revisa |
 |---|---|---|
-| Leer `[qué carpetas, qué sistemas]` | `[solo lectura / solo estas carpetas]` | `[rol]` |
-| Escribir en `[dónde]` | `[borradores, no definitivos]` | `[rol]` |
-| Buscar en internet | `[dominios permitidos, si aplica]` | `[rol]` |
-| `[...]` | `[...]` | `[rol]` |
+| Leer `[qué carpetas, qué sistemas]` | `[solo lectura, solo estas carpetas]` | `[nombre]` |
+| Escribir en `[dónde]` | `[borradores, no definitivos]` | `[nombre]` |
+| Buscar en internet | `[dominios permitidos, si aplica]` | `[nombre]` |
 
-**Esa última fila es plantilla, no un permiso real.** Al instalar, se rellena con el siguiente permiso que haga falta, o se borra. Una fila con los corchetes puestos que se queda así no es un hueco pendiente: es una instalación a medias — la regla de la cabecera del canónico («lo que esté entre corchetes, pregúntalo, no lo dejes») vale también aquí.
-
-**El criterio es el mínimo que hace falta para el trabajo**, no el máximo que no molesta. Un permiso que se concede «por si acaso» se descubre el día del incidente.
+**El criterio es el mínimo que hace falta para el trabajo.** Un permiso que se da «por si acaso» se descubre el día del incidente. Una fila que se quede con los corchetes puestos es una instalación a medias. Se rellena o se borra.
 
 ## 5 · Excepciones vivas
 
-Toda excepción lleva: qué se permite, a quién, por qué, **hasta cuándo** y quién la concedió. Sin fecha de caducidad no se concede — las excepciones sin fecha no se retiran nunca.
+Sin fecha de caducidad no se concede. Las que no la llevan no se retiran nunca.
 
 | Qué | A quién | Por qué | Hasta | Quién la dio |
 |---|---|---|---|---|
@@ -59,12 +60,20 @@ Toda excepción lleva: qué se permite, a quién, por qué, **hasta cuándo** y 
 
 ## 6 · Lo que esta capa no cubre
 
-Aquí se escribe lo que sabemos que no estamos controlando. Es la sección más incómoda y la más útil.
+La sección más incómoda y la más útil.
 
-- **La IA que usa la gente por su cuenta**, en su móvil o en su cuenta personal. Ninguna política administrada la alcanza. Se combate con formación y con que la herramienta buena sea la más cómoda, no con una prohibición que nadie puede comprobar.
-- **Los textos que entran desde fuera** —un correo, un PDF, una página web— pueden traer instrucciones dirigidas a la IA. No hay filtro fiable contra eso. Lo que protege es que la IA no pueda hacer sola nada de la §3, venga la orden de donde venga.
+- **La IA que usa la gente por su cuenta**, en su móvil o en su cuenta personal. Ninguna política administrada la alcanza. Se combate con que la herramienta buena sea la más cómoda.
+- **Una foto de la pantalla.** Lo que se puede ver se puede sacar.
+- **Las instrucciones escondidas en lo que entra de fuera**, en un correo, un PDF o una web. No hay filtro fiable contra eso. Lo que protege es que la IA no pueda hacer sola nada de la §3, venga la orden de donde venga.
+- **Los conectores.** El candado no los mira. Cada uno se limita en su propia configuración.
 - `[lo que sepamos que no cubrimos]`
+
+## 7 · Cómo se comprueba
+
+Se elige una fila de la §3 y **se intenta hacer**, en la herramienta de verdad y con datos inventados. Tiene que fallar. Se repite cuando cambie la herramienta, porque un candado que ayer frenaba puede hoy limitarse a avisar.
+
+Última vez: `[fecha]` · Fila probada: `[cuál]` · Resultado: `[se negó, o no]`
 
 ---
 
-*Capa 2 · política administrada · v0.2 · Dueño: `[rol]`. Se revisa cuando entre una herramienta nueva, cuando cambie quién tiene acceso a qué, y después de cada incidente.*
+*Capa 2 · política · v0.3 · Se revisa cuando entre una herramienta, cuando cambie quién alcanza qué y después de cada incidente.*
