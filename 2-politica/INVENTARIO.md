@@ -46,4 +46,4 @@ Un inventario que solo crece no lo está mirando nadie.
 
 ---
 
-*Capa 2 · política · v0.3 · Dueño, `[nombre]`.*
+*Capa 2 · política · v0.4 · Dueño, `[nombre]`.*

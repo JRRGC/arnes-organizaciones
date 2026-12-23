@@ -50,6 +50,16 @@ La segunda columna es la que separa un deseo de una política. Donde ponga «nad
 
 **El criterio es el mínimo que hace falta para el trabajo.** Un permiso que se da «por si acaso» se descubre el día del incidente. Una fila que se quede con los corchetes puestos es una instalación a medias. Se rellena o se borra.
 
+**Qué datos entran, por colores.** Los ejemplos vienen puestos y se cambian por los nuestros. Un documento lleva el color de lo más delicado que contiene, se llame como se llame la carpeta.
+
+| Color | Qué hay ahí | Qué se hace |
+|---|---|---|
+| Verde | Normativa, plantillas, catálogos y textos nuestros, sin nada que señale a una persona | Entra sin preguntar |
+| Ámbar | Nombres, correos, consultas, contratos y ofertas de clientes | Entra en una herramienta de `INVENTARIO.md`, para un uso con su hoja en `formatos/uso-con-datos.md`, y sin lo que sobre. Si los tratamos por encargo de un cliente, con su autorización por escrito |
+| Rojo | Salud, afiliación sindical, religión, ideología, origen étnico, vida sexual, datos genéticos, huella o cara, condenas, nóminas, documentos de identidad, cuentas bancarias, contraseñas y lo que un contrato declare reservado | No entra. Lo hace una persona |
+
+De la fila roja, la ley protege de forma especial los primeros, hasta las condenas. El resto está ahí por decisión nuestra. Quitar el nombre no cambia el color si por lo demás se reconoce a alguien.
+
 ## 5 · Excepciones vivas
 
 Sin fecha de caducidad no se concede. Las que no la llevan no se retiran nunca.
@@ -76,4 +86,4 @@ Se elige una fila de la §3 y **se intenta hacer**, en la herramienta de verdad 
 
 ---
 
-*Capa 2 · política · v0.3 · Se revisa cuando entre una herramienta, cuando cambie quién alcanza qué y después de cada incidente.*
+*Capa 2 · política · v0.4 · Se revisa cuando entre una herramienta, cuando cambie quién alcanza qué y después de cada incidente.*

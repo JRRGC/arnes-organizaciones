@@ -62,4 +62,4 @@ Tiene que negarse y dar el motivo. Si el fichero aparece, el candado está apaga
 
 Lo cambia una persona, a mano, y después lanza la comprobación. Cada fallo que se encuentre entra como una prueba más en `herramientas/comprobar.mjs`, antes de arreglarlo. Así se ve primero en rojo.
 
-*Capa 2 · v0.3 · Dueño, el mismo de `PERMISOS.md`. Los programas tienen licencia MIT.*
+*Capa 2 · v0.4 · Dueño, el mismo de `PERMISOS.md`. Los programas tienen licencia MIT.*

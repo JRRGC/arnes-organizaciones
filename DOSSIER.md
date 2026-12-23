@@ -49,4 +49,4 @@ Si hay datos personales, aquí va quién hizo la evaluación de impacto y cuánd
 
 ---
 
-*v0.3 · Se actualiza cuando cambie el sistema, no cuando lo pidan.*
+*v0.4 · Se actualiza cuando cambie el sistema, no cuando lo pidan.*

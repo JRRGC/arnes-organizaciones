@@ -12,4 +12,4 @@ Tres usos.
 2. **Lo que pasa a `aprobado/`.** Quien lo aprueba lo copia allí y lo apunta aquí. Lo que está en `aprobado/` y no tiene línea no está aprobado.
 3. **Lo que se decidió no hacer.** Es lo que más se vuelve a proponer, y con la razón escrita se contesta en un minuto.
 
-*Memoria · v0.3 · La escribe quien decide.*
+*Memoria · v0.4 · La escribe quien decide.*

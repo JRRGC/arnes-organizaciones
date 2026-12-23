@@ -42,4 +42,4 @@ Sin una medida de antes no hay mejora, hay sensación. Se puntúa cada fila de 1
 
 **Hay algo que esto no mide.** Cuánta comprensión se pierde, si dentro de un año sabremos hacer lo que hoy delegamos. No sabemos medirlo bien, y el hueco se deja a la vista.
 
-*Memoria · v0.3 · Lo mantiene `[nombre]`.*
+*Memoria · v0.4 · Lo mantiene `[nombre]`.*

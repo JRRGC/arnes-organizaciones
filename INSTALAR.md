@@ -92,4 +92,4 @@ Para saber si compensa están la carpeta `piloto/` y su cuenta. Se empieza a med
 
 **Cuando salga una versión nueva.** Se sustituyen los programas y los formatos. Lo propio no se toca, y es propio todo lo que se añadió, se cambió o se quitó. Una regla que se quitó no vuelve al actualizar.
 
-*Guía de instalación · v0.3 · Los nombres de los menús cambian cada pocos meses. El sitio donde va cada cosa, no.*
+*Guía de instalación · v0.4 · Los nombres de los menús cambian cada pocos meses. El sitio donde va cada cosa, no.*

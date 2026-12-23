@@ -77,4 +77,4 @@ Un gate escrito no impide nada. Dice quién responde. Lo que frena de verdad es 
 
 ---
 
-*Capa 2 · política · v0.3 · Dueño, `[nombre]`. Se revisa cuando cambie la organización o cuando una consulta llegue tarde.*
+*Capa 2 · política · v0.4 · Dueño, `[nombre]`. Se revisa cuando cambie la organización o cuando una consulta llegue tarde.*

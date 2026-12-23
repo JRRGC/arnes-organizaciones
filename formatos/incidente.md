@@ -25,4 +25,4 @@ Los plazos de aviso están en `VIGENCIAS.md`. Aquí no se copian.
 
 Al cerrar, una línea en `memoria/LECCIONES.md`.
 
-*v0.3 · Dueño, `[nombre]`.*
+*v0.4 · Dueño, `[nombre]`.*

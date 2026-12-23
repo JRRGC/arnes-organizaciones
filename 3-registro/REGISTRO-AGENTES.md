@@ -18,7 +18,7 @@ Qué alcanza:       [sistemas, carpetas, buzones, datos]
 Qué NO puede:      [los límites de este, y qué los hace cumplir]
 Decide o propone:  [propone / decide dentro de estos límites]
 Quién lo comprueba:[quién, y no puede ser él mismo]
-Datos personales:  [no / sí, cuáles y con qué base]
+Datos personales:  [no / sí, cuáles, con qué base y dónde está su hoja]
 Uso delicado:      [no / sí. Selección, notas, crédito, ayudas o cualquier decisión sobre alguien]
 Nuestro papel:     [lo usamos / lo damos con nuestro nombre. Si es lo segundo, VIGENCIAS.md]
 Alta:              [fecha]     Revisión: [fecha]     Última vez usado: [fecha]
@@ -36,7 +36,7 @@ Baja:              [fecha, y qué se hizo con sus accesos]
 1. **Un agente, un dueño, con nombre.** «El departamento» no responde de nada.
 2. **Un propósito por agente.** El que hace de todo no se puede acotar ni auditar.
 3. **Se da de alta antes de usarse.**
-4. **Si toca datos de personas, se anota aquí y se avisa a quien lleve protección de datos.** También «solo para probar».
+4. **Si toca datos de personas, se anota aquí, se rellena su hoja y se avisa a quien lleve protección de datos.** También «solo para probar». La hoja es `formatos/uso-con-datos.md` y dice dónde queda cada dato, cuánto tiempo y quién lo borra.
 5. **La fecha de último uso se mira en la herramienta, no se pregunta.** Un agente que nadie usa se da de baja.
 6. **Baja de verdad.** Se retiran accesos y credenciales y se escribe la fecha. Un agente apagado que conserva sus llaves sigue conectado.
 
@@ -50,4 +50,4 @@ Baja:              [fecha, y qué se hizo con sus accesos]
 
 ---
 
-*Capa 3 · registro · v0.3 · Dueño, `[nombre, de la dirección o responsable de IA]`.*
+*Capa 3 · registro · v0.4 · Dueño, `[nombre, de la dirección o responsable de IA]`.*

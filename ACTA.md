@@ -44,4 +44,4 @@ Nada empieza a funcionar de verdad sin esto firmado. Es la diferencia entre un s
 
 Este sistema se vuelve a mirar el `[fecha]` y también **el día siguiente al primer incidente**.
 
-*v0.3 · Se guarda firmada.*
+*v0.4 · Se guarda firmada.*

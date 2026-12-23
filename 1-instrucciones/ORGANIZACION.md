@@ -79,8 +79,8 @@ El reparto completo está en `GATES.md` y **manda sobre tu criterio**. En corto:
 
 ## 7 · Qué queda registrado
 
-De cada trabajo que salga de aquí queda escrito qué se pidió, qué hiciste, qué rechazamos y quién lo firma. Vive en `[dónde]`. Si te pedimos «el registro de hoy», lo redactas tú y lo guardamos nosotros. La última línea, quién responde, la escribe una persona.
+De cada trabajo que salga de aquí queda escrito qué se pidió, qué hiciste, qué rechazamos y quién lo firma. Si ha entrado algún dato de una persona, también cuál y dónde ha quedado, sin copiarlo. Vive en `[dónde]`. Si te pedimos «el registro de hoy», lo redactas tú y lo guardamos nosotros. La última línea, quién responde, la escribe una persona.
 
 ---
 
-*Capa 1 · texto común de la organización · v0.3 · Se guarda como `AGENTS.md` en la carpeta de trabajo o se pega entero en las instrucciones del proyecto. Conviene no pasar de 8.000 caracteres.*
+*Capa 1 · texto común de la organización · v0.4 · Se guarda como `AGENTS.md` en la carpeta de trabajo o se pega entero en las instrucciones del proyecto. Conviene no pasar de 8.000 caracteres.*

@@ -26,4 +26,4 @@ Pasa si:           [condición que otra persona pueda mirar]
 
 Un solo fallo en los dos últimos basta para parar. Los juzga una persona, o un agente que no sepa cuál es la versión nueva.
 
-*v0.3 · Dueño, `[nombre]`.*
+*v0.4 · Dueño, `[nombre]`.*

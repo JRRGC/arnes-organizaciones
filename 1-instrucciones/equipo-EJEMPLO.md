@@ -32,4 +32,4 @@ Además de los límites generales, aquí no se automatiza:
 
 ---
 
-*Capa 1 · arnés de equipo · v0.3 · Dueño, `[responsable del equipo]`. Se copia uno por equipo y no se comparte entre dos.*
+*Capa 1 · arnés de equipo · v0.4 · Dueño, `[responsable del equipo]`. Se copia uno por equipo y no se comparte entre dos.*

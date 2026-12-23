@@ -28,4 +28,4 @@ Lo comprueba `[quién, y no puede ser él mismo]`. Cuando no lo cumpla, se anota
 
 ---
 
-*Capa 1 · arnés de agente · v0.3 · Dueño, el mismo que en su ficha del registro.*
+*Capa 1 · arnés de agente · v0.4 · Dueño, el mismo que en su ficha del registro.*

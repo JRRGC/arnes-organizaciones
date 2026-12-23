@@ -29,4 +29,4 @@ Cuando una regla se vuelve costumbre sale de arriba y se anota aquí. Un arnés 
 3. **Si algo falla dos veces, no se repite más alto.** La regla está mal escrita o está en el sitio equivocado. Si lo puede hacer cumplir un programa, se la queda el programa.
 4. **Una regla que ya no es cierta se quita ese día.** La IA la sigue igual, aunque tenga delante lo contrario.
 
-*Memoria · v0.3 · La alimenta cada equipo y la poda `[nombre]`.*
+*Memoria · v0.4 · La alimenta cada equipo y la poda `[nombre]`.*

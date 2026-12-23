@@ -2,6 +2,18 @@
 
 Al actualizar se sustituye **solo el mecanismo**, es decir, los programas, los formatos y las plantillas que no se hayan tocado. **Lo propio de cada organización no se toca**, y eso incluye lo que decidió borrar.
 
+## v0.4 · diciembre de 2026
+
+El arnés sigue también al dato, y no solo al trabajo.
+
+- **`formatos/uso-con-datos.md`** dice dónde queda cada dato, cuánto tiempo y quién lo borra, quién contesta si una persona pregunta por lo suyo y a qué línea del registro de actividades de tratamiento pertenece el uso. Sigue siendo una hoja.
+- **`PERMISOS.md` §4** trae los datos por colores, verde, ámbar y rojo, con ejemplos que se cambian.
+- **`REGISTRO-AGENTES.md`** apunta a la hoja desde la ficha y desde la regla 4.
+- **`ORGANIZACION.md` §7** pide anotar qué dato de una persona entró en un trabajo y dónde quedó, sin copiarlo.
+- **`VIGENCIAS.md`** suma tres filas, contestar a quien pide sus datos, bloquear antes de destruir y el registro de actividades. En la del contrato recuerda que quien trabaja por encargo necesita autorización escrita para pasar esos datos por una IA. La reforma europea de ese registro está firmada y sin publicar, y va en lo que se espera.
+
+Los programas no cambian. **Sin probar** con una organización real.
+
 ## v0.3 · diciembre de 2026
 
 La política deja de ser solo un texto.

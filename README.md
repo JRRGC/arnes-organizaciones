@@ -31,7 +31,7 @@ INSTALAR.md         se empieza aquí
 memoria/            LECCIONES.md · DECISIONES.md · MARCADOR.md
 herramientas/       instalar, comprobar y piloto
 piloto/             la cuenta de si compensa, con un ejemplo inventado
-formatos/           media página por uso con datos · hoja del incidente · diez casos
+formatos/           una hoja por uso con datos · hoja del incidente · diez casos
 VIGENCIAS.md        las fechas de las normas, en un solo sitio
 DOSSIER.md          qué enseñar a quien tiene que fiarse
 ACTA.md             nada arranca sin esto firmado
@@ -67,4 +67,4 @@ Para la organización que no tiene un equipo dedicado a la IA. Una pyme, un ayun
 
 ---
 
-*v0.3 · Acompaña al libro «Este libro no se lee, se instala. El arnés corporativo», donde se cuenta la prueba y lo que salió mal en ella. Los textos tienen licencia CC BY 4.0 y los programas, MIT. Hermano del [arnés universitario](https://github.com/JRRGC/arnes-universitario), que hace lo mismo para una persona que estudia.*
+*v0.4 · Acompaña al libro «Este libro no se lee, se instala. El arnés corporativo», donde se cuenta la prueba y lo que salió mal en ella. Los textos tienen licencia CC BY 4.0 y los programas, MIT. Hermano del [arnés universitario](https://github.com/JRRGC/arnes-universitario), que hace lo mismo para una persona que estudia.*
